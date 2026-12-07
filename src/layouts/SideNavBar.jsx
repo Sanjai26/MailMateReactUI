@@ -9,9 +9,9 @@ import settingsIcon from "../assets/icons/settings.png";
 
 const navItems = [
     { label: "Dashboard", icon: dashboardIcon, path: "/admin/dashboard" },
-    { label: "Mail Scheduler", icon: schedulerIcon, path: "/admin/mailscheduler" },
+    { label: "Report Scheduler", icon: schedulerIcon, path: "/admin/reportscheduler" },
     { label: "Mail Templates", icon: mailTemplateIcon, path: "/admin/mailtemplate" },
-    { label: "Users", icon: userIcon, path: "/admin/users" },
+    { label: "Customers", icon: userIcon, path: "/admin/customers" },
     { label: "Settings", icon: settingsIcon, path: "/admin/settings" },
 ];
 

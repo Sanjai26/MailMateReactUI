@@ -18,7 +18,7 @@
 .main-content
 {
     margin-left: 35px;
-    font-size: 12px;
+    font-size: 14px;
     margin-top: 60px;
 }
 
@@ -48,8 +48,220 @@
     font-size: 12px;
     padding: 4px 8px;
 }
+* {
+    font-family: sans-serif;
+}
 
-.text-bold
+
+.text-box
 {
-    
+    padding: 1px 10px 1px 10px !important ;
+    width: 50% !important;
+    border-radius: 2px !important;
+    font-size: large;
+}
+
+.customer-detail-page .form-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.customer-detail-page .form-row > label {
+    width: 50%;
+    margin-bottom: 0;
+    text-align: right;
+}
+
+.customer-detail-page form {
+    max-width: 640px;
+    margin: 0 auto;
+}
+
+.customer-detail-page .card-body {
+    padding-top: 8px;
+    padding-bottom: 8px;
+}
+
+.customer-detail-page .form-label {
+    font-size: 12px;
+}
+
+.customer-detail-page h2 {
+    font-size: 20px;
+}
+
+.customer-detail-page {
+    color-scheme: light;
+}
+
+.customer-detail-page .customer-active-radio-group {
+    display: flex;
+    align-items: center;
+    gap: 26px;
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+.customer-detail-page .customer-active-radio-group legend {
+    float: none;
+    width: auto;
+    margin: 0 8px 0 0;
+    font-size: 12px;
+}
+
+.customer-detail-page .customer-active-radio-group label {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    margin: 0;
+}
+
+.customer-detail-page .customer-active-radio-group input {
+    width: 15px;
+    height: 15px;
+    margin: 0;
+    flex: 0 0 15px;
+    appearance: none;
+    border: 1px solid #c8c8c8;
+    border-radius: 50%;
+    background-color: #fff;
+    cursor: pointer;
+}
+
+.customer-detail-page .customer-active-radio-group input:checked {
+    border: 2px solid #55b85a;
+    background-image: radial-gradient(circle, #55b85a 0 5px, transparent 5.5px);
+}
+
+.customer-detail-page .customer-active-radio-group input:focus-visible {
+    outline: 2px solid rgba(85, 184, 90, 0.35);
+    outline-offset: 2px;
+}
+
+.customer-detail-page h2 {
+    color: #212529;
+}
+
+.btn-primary {
+    background-color: #3575d4  !important;
+    border-color: #3575d4  !important;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    border-radius: 1%;
+    border: none !important;
+    padding: 5px 10px 5px 10px;
+    text-align: center;
+    border-radius: 1%;
+     display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-primary:hover {
+    background-color: #2864b8  !important;
+    border-color: #2864b8  !important;
+    border-radius: 1%;
+}
+
+.btn-outline-secondary{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(209, 210, 212) !important;
+    color: #212529 !important;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    border-radius: 1%;
+    border: none !important;
+    padding: 5px 10px 5px 10px;
+    text-align: center;
+}
+
+.btn.btn-outline-secondary:hover {
+    background-color: rgb(209, 210, 212)  !important;
+    border: none !important;
+    color: #212529  !important;
+    border-radius: 1%;
+}
+
+.font-size-12px
+{
+    font-size: 12px;
+}
+
+.btn-outline-danger
+{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    border-radius: 1%;
+    padding: 5px 10px 5px 10px;
+    text-align: center;
+}
+
+
+.form-control{
+    font-size: 14px !important;
+    border-radius: 3px !important;
+}
+
+.form-select
+{
+    font-size: 14px !important;
+    border-radius: 3px !important;
+}
+/* Scheduler selection tables: larger white checkboxes and radios */
+.modal-custom-dialog table.dataTable input[type="checkbox"],
+.modal-custom-dialog table.dataTable input[type="radio"] {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 18px;
+    height: 18px;
+    margin: 0;
+    background-color: #ffffff;
+    border: 1.5px solid #64748b;
+    cursor: pointer;
+    vertical-align: middle;
+}
+
+.modal-custom-dialog table.dataTable input[type="checkbox"] {
+    border-radius: 4px;
+}
+
+.modal-custom-dialog table.dataTable input[type="radio"] {
+    border-radius: 50%;
+}
+
+.modal-custom-dialog table.dataTable input[type="checkbox"]:checked {
+    background-color: #0d6efd;
+    border-color: #0d6efd;
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3e%3cpath fill='none' stroke='%23fff' stroke-linecap='round' stroke-linejoin='round' stroke-width='3' d='m6 10 3 3 6-6'/%3e%3c/svg%3e");
+}
+
+.modal-custom-dialog table.dataTable input[type="checkbox"]:indeterminate {
+    background-color: #0d6efd;
+    border-color: #0d6efd;
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3e%3cpath fill='none' stroke='%23fff' stroke-linecap='round' stroke-width='3' d='M6 10h8'/%3e%3c/svg%3e");
+}
+
+.modal-custom-dialog table.dataTable input[type="radio"]:checked {
+    background-color: #ffffff;
+    border-color: #0d6efd;
+    background-image: radial-gradient(circle, #0d6efd 0 45%, transparent 50%);
+}
+
+.btn-outline-primary
+{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    border-radius: 1%;
+    padding: 5px 10px 5px 10px;
+    text-align: center;
 }

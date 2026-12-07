@@ -1,0 +1,226 @@
+.settings-page {
+    box-sizing: border-box;
+    min-height: calc(100vh - 60px);
+    padding: 24px;
+    background: #ffffff;
+    color: #212529;
+    color-scheme: light;
+}
+
+.sender-settings {
+    box-sizing: border-box;
+    width: min(640px, 100%);
+    padding: 0;
+    color: #212529;
+    text-align: left;
+}
+
+.sender-settings h1 {
+    margin: 0 0 20px;
+    color: #212529;
+    font-size: 24px;
+    font-weight: 600;
+    letter-spacing: 0;
+    line-height: 1.3;
+}
+
+.sender-settings-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.settings-field {
+    display: grid;
+    min-width: 0;
+    grid-template-columns: 150px minmax(0, 1fr);
+    align-items: center;
+    column-gap: 16px;
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+.settings-field label,
+.settings-field legend {
+    grid-column: 1;
+    align-self: center;
+    float: none;
+    width: auto;
+    margin: 0;
+    padding: 0;
+    color: #495057;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 18px;
+}
+
+.settings-field input:not([type="radio"]),
+.settings-radio-group {
+    grid-column: 2;
+    align-self: center;
+}
+
+.settings-field legend,
+.settings-radio-group {
+    grid-row: 1;
+}
+
+.settings-field input:not([type="radio"]) {
+    box-sizing: border-box;
+    width: 100%;
+    height: 38px;
+    min-width: 0;
+    padding: 7px 12px;
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+    outline: none;
+    background: #ffffff;
+    color: #212529;
+    font: 16px/22px sans-serif;
+}
+
+.settings-field input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    justify-self: start;
+    padding: 0;
+    accent-color: #0d6efd;
+    cursor: pointer;
+}
+
+.settings-field input:not([type="radio"]):focus {
+    border-color: #86b7fe;
+    box-shadow: 0 0 0 3px rgb(13 110 253 / 18%);
+}
+
+.settings-field input:not([type="radio"])::placeholder {
+    color: #6c757d;
+    opacity: 1;
+}
+
+.settings-host-port {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.settings-test-button,
+.settings-cancel-button,
+.settings-save-button {
+    display: inline-flex;
+    min-height: 35px;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+    color: #212529;
+    font: 14px/20px sans-serif;
+    cursor: pointer;
+}
+
+.settings-test-button:focus-visible,
+.settings-cancel-button:focus-visible,
+.settings-save-button:focus-visible {
+    outline: 2px solid #86b7fe;
+    outline-offset: 2px;
+}
+
+.settings-radio-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding: 4px 0;
+}
+
+.settings-radio-option {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    color: #212529;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.settings-radio-option input {
+    width: 16px;
+    height: 16px;
+    margin: 0;
+    accent-color: #0d6efd;
+    cursor: pointer;
+}
+
+.settings-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 8px;
+}
+
+.settings-test-button,
+.settings-cancel-button {
+    padding: 6px 14px;
+    background: #ffffff;
+}
+
+.settings-test-button {
+    gap: 7px;
+}
+
+.settings-test-button:hover,
+.settings-cancel-button:hover {
+    background: #f8f9fa;
+}
+
+.settings-footer-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.settings-save-button {
+    min-width: 65px;
+    padding: 6px 16px;
+    border-color: #0d6efd;
+    background: #0d6efd;
+    color: #ffffff;
+}
+
+.settings-save-button:hover {
+    border-color: #0b5ed7;
+    background: #0b5ed7;
+}
+
+.settings-message {
+    min-height: 0;
+    margin: 0;
+    color: #495057;
+    font-size: 12px;
+    line-height: 16px;
+}
+
+.settings-message:empty {
+    display: none;
+}
+
+@media (max-width: 480px) {
+    .settings-page {
+        padding: 16px;
+    }
+
+    .sender-settings {
+        padding: 0;
+    }
+
+    .settings-field {
+        grid-template-columns: minmax(0, 1fr);
+        row-gap: 6px;
+    }
+
+    .settings-field label,
+    .settings-field legend,
+    .settings-field input:not([type="radio"]),
+    .settings-radio-group {
+        grid-column: 1;
+    }
+}

@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import "../css/common.css";
 import "../css/header.css";
 
@@ -6,7 +7,7 @@ function Header() {
 
     return (
         <header className="app-header">
-            <a href="#" className="app-header-logo">
+            <Link to="/admin/dashboard" className="app-header-logo">
                 <img
                     src="/images/logo.png"
                     alt="MailMate Logo"
@@ -17,7 +18,7 @@ function Header() {
                 <span className="app-header-logo-text">
                     Mail<span className="app-header-logo-accent">Mate</span>
                 </span>
-            </a>
+            </Link>
 
             <div className="app-header-actions">
 

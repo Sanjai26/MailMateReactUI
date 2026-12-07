@@ -1,0 +1,214 @@
+.dynamic-attribute-details {
+    font-size: 14px;
+}
+
+.dynamic-attribute-details .attribute-error-message,
+.dynamic-attribute-details .attribute-success-message {
+    position: fixed;
+    top: 80px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 1100;
+    width: max-content;
+    max-width: 90vw;
+    margin: 0;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.dynamic-attribute-details .attribute-form-row {
+    display: grid;
+    grid-template-columns: 30% minmax(0, 1fr);
+    align-items: center;
+    min-height: 48px;
+    border-top: 1px solid #e9ecef;
+}
+
+.dynamic-attribute-details .attribute-form-row > label,
+.dynamic-attribute-details .attribute-label {
+    margin: 0;
+    padding: 10px 6px;
+    font-weight: 400;
+}
+
+.dynamic-attribute-details .required-marker {
+    margin-left: 2px;
+}
+
+.dynamic-attribute-details .attribute-field {
+    position: relative;
+    min-width: 0;
+    padding: 6px;
+}
+
+.dynamic-attribute-details .attribute-field > input,
+.dynamic-attribute-details .attribute-option-entry > input {
+    height: 34px;
+    border: 1px solid #ced4da;
+    border-radius: 0;
+    font-size: 14px;
+}
+
+.dynamic-attribute-details .attribute-field > input.attribute-type-value {
+    width: 100%;
+    padding: 0 10px;
+    border-color: transparent;
+    background: transparent;
+    box-shadow: none;
+    cursor: default;
+}
+
+.dynamic-attribute-details .attribute-name-field > input {
+    padding-right: 48px;
+}
+
+.dynamic-attribute-details .attribute-limit {
+    position: absolute;
+    top: 50%;
+    right: 18px;
+    color: #adb5bd;
+    transform: translateY(-50%);
+}
+
+.dynamic-attribute-details .attribute-option-entry {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 64px;
+    gap: 12px;
+    padding-right: 27%;
+}
+
+.dynamic-attribute-details .attribute-option-entry .btn {
+    height: 38px;
+    border-radius: 3px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.dynamic-attribute-details .option-limit {
+    top: 23px;
+    right: calc(27% + 85px);
+}
+
+.dynamic-attribute-details .attribute-options-table {
+    margin-top: 10px;
+    border-bottom: 1px solid #e9ecef;
+}
+
+.dynamic-attribute-details .attribute-options-heading,
+.dynamic-attribute-details .attribute-option-row {
+    display: grid;
+    grid-template-columns: 126px minmax(0, 1fr);
+    align-items: center;
+    min-height: 36px;
+}
+
+.dynamic-attribute-details .attribute-options-heading {
+    background: #f5f7f8;
+    font-weight: 600;
+}
+
+.dynamic-attribute-details .attribute-options-heading > span,
+.dynamic-attribute-details .attribute-option-row > span,
+.dynamic-attribute-details .attribute-option-row > input {
+    padding: 6px 10px;
+}
+
+.dynamic-attribute-details .attribute-option-actions {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.dynamic-attribute-details .icon-action {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: #18324b;
+    font-size: 15px;
+}
+
+.dynamic-attribute-details .option-edit-input {
+    width: min(100%, 420px);
+    height: 30px;
+    border-radius: 0;
+    font-size: 14px;
+}
+
+.dynamic-attribute-details .attribute-radio-group {
+    display: flex;
+    align-items: center;
+    gap: 26px;
+}
+
+.dynamic-attribute-details .attribute-radio-group label {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    margin: 0;
+}
+
+.dynamic-attribute-details .attribute-radio-group input {
+    width: 15px !important;
+    height:  15px !important;
+    margin: 0;
+    flex: 0 0 15px;
+    appearance: none;
+    border: 1px solid #c8c8c8;
+    border-radius: 50%;
+    background-color: #fff;
+    cursor: pointer;
+}
+
+.dynamic-attribute-details .attribute-radio-group input:checked {
+    border: 2px solid #55b85a;
+    background-image: radial-gradient(circle, #55b85a 0 5px, transparent 5.5px);
+}
+
+.dynamic-attribute-details .attribute-radio-group input:focus-visible {
+    outline: 2px solid rgba(85, 184, 90, 0.35);
+    outline-offset: 2px;
+}
+
+.dynamic-attribute-details .attribute-form-actions {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    padding: 6px 0 24px;
+    border-top: 1px solid #e9ecef;
+}
+
+.dynamic-attribute-details .attribute-form-actions .btn {
+    min-width: 80px;
+    min-height: 38px;
+    border-radius: 3px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+@media (max-width: 640px) {
+    .dynamic-attribute-details .attribute-form-row {
+        grid-template-columns: 1fr;
+        padding: 6px 0;
+    }
+
+    .dynamic-attribute-details .attribute-form-row > label,
+    .dynamic-attribute-details .attribute-label {
+        padding: 4px 6px 0;
+    }
+
+    .dynamic-attribute-details .attribute-option-entry {
+        padding-right: 0;
+    }
+
+    .dynamic-attribute-details .option-limit {
+        right: 82px;
+    }
+
+    .dynamic-attribute-details .attribute-options-heading,
+    .dynamic-attribute-details .attribute-option-row {
+        grid-template-columns: 92px minmax(0, 1fr);
+    }
+}

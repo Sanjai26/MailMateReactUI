@@ -4,6 +4,40 @@
   box-shadow: none !important;
 }
 
+.users-page table.dataTable > tbody > tr:hover,
+.users-page table.dataTable.hover > tbody > tr:hover,
+.users-page table.dataTable.display > tbody > tr:hover {
+  box-shadow: none !important;
+}
+
+.users-page table.dataTable > tbody > tr:hover > *,
+.users-page table.dataTable.hover > tbody > tr:hover > *,
+.users-page table.dataTable.display > tbody > tr:hover > * {
+  box-shadow: none !important;
+}
+
+.users-page .action-column,
+.users-page .action-column:hover,
+.users-page .action-column .btn,
+.users-page .action-column .btn:hover,
+.users-page .action-column .btn:focus,
+.users-page .action-column .btn:active {
+  box-shadow: none !important;
+}
+
+.users-page .edit-attribute,
+.users-page .edit-attribute:hover,
+.users-page .edit-attribute:focus,
+.users-page .edit-attribute:active,
+.users-page .edit-user,
+.users-page .edit-user:hover,
+.users-page .edit-user:focus,
+.users-page .edit-user:active {
+  border: 0 !important;
+  outline: 0 !important;
+  box-shadow: none !important;
+}
+
 .users-page .dataTable tbody td {
   vertical-align: middle;
 }
